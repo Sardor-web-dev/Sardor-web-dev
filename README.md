@@ -1,84 +1,54 @@
-# 👋 Hi, I'm **Sardor Djamolov**
+<h1 align="center">Sardor Djamolov</h1>
+<p align="center">
+  Full-stack developer · Ex-OZON · Founder of <a href="https://github.com/Sardor-Danila-Systems">SDS</a> &amp; <a href="https://oson-uy.uz">Oson Uy</a> · Python instructor at WEPRO
+  <br/>
+  📍 Samarkand, Uzbekistan
+</p>
 
-Welcome to my GitHub profile!  
-I'm a passionate **fullstack web developer** who loves building fast, modern, and scalable web applications.
-
----
-
-## 👨‍💻 About Me
-
-- 🔭 Currently learning **Backend** development (Go, Node.js, Prisma, PostgreSQL, Python, Django, FastAPI).
-- 🌱 Constantly improving my skills in **React**, **Next.js**, and **Fullstack Development**.
-- 💼 Looking for new opportunities and collaborations on exciting web projects.
-- 🧠 Always curious and motivated to learn new technologies.
-- 🌐 Portfolio: [reactpartfolio.netlify.app](https://reactpartfolio.netlify.app/)
-- 📬 Telegram: [@Djamolov_Sardor](https://t.me/Djamolov_Sardor)
+<p align="center">
+  <a href="https://portfolio-plum-delta-vbrsf8un9i.vercel.app">Portfolio</a> ·
+  <a href="https://t.me/Djamolov_Sardor">Telegram</a> ·
+  <a href="https://www.linkedin.com/in/sardor-djamolov-913897347">LinkedIn</a> ·
+  <a href="https://instagram.com/sardor_djamolov7">Instagram</a>
+</p>
 
 ---
 
-## 🧠 Skills
+I build web products end-to-end — from the database schema to the last pixel of the UI — and ship them to production.
+3+ years in IT: frontend at **OZON**, product work for startups, and now running my own dev studio.
 
-### 🖥️ Languages  
-![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+- 🏢 **[Sardor & Danila Systems](https://github.com/Sardor-Danila-Systems)** — dev studio building web apps, Telegram bots and internal tools for businesses
+- 🏠 **[Oson Uy](https://oson-uy.uz)** — PropTech platform for new-build real estate in Uzbekistan
+- 🎓 **WEPRO** — I teach the Python development course and mentor students
 
+## 🛠 Stack
 
-### ⚙️ Frameworks & Libraries  
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-38B2AC?logo=tailwind-css&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?logo=react&logoColor=white)
-![Expo](https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![GORM](https://img.shields.io/badge/GORM-00ADD8?logo=go&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,nestjs,go,python,django,fastapi,postgres,prisma,docker,vercel&perline=14" />
+</p>
 
-### 🛠 Tools  
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?logo=webpack&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?logo=androidstudio&logoColor=white)
-![WebStorm](https://img.shields.io/badge/WebStorm-000000?logo=webstorm&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-000000?logo=pycharm&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-44A833?logo=anaconda&logoColor=white)
+**Main:** TypeScript · Next.js · React · NestJS · PostgreSQL + Prisma
+**Also:** Go · Python (Django, FastAPI, aiogram) · React Native / Expo
 
----
+## 🚀 Featured projects
 
-## 🚀 Projects
+| Project | What it is | Stack | Links |
+|---|---|---|---|
+| **Kids City** | E-commerce for a kids clothing store: web, Go backend and Android app | Next.js · Go · React Native · PostgreSQL | [Live](https://kids-city-final.vercel.app) · [Web](https://github.com/Sardor-web-dev/Kids-City-final) · [API](https://github.com/Sardor-web-dev/kids-city-go) · [Android](https://github.com/Sardor-web-dev/kids-city-android) |
+| **Crypto App** | Full-stack crypto tracking app | Next.js · TypeScript | [Live](https://fullstack-crypto-app.vercel.app) · [Code](https://github.com/Sardor-web-dev/Fullstack_Crypto_App) |
+| **Polyglot School** | Website for an international language school | Next.js · TypeScript | [Live](https://polyglot-international-school.vercel.app) · [Code](https://github.com/Sardor-web-dev/polyglot-inter-language-school) |
+| **Hotel** | Hotel booking website | Next.js · TypeScript | [Live](https://hotel-roan-nine.vercel.app) · [Code](https://github.com/Sardor-web-dev/Hotel) |
+| **Pilav Tour** | Travel agency website | Next.js · TypeScript | [Live](https://pilav-tour-open.vercel.app) · [Code](https://github.com/Sardor-web-dev/pilav-tour-open) |
+| **aiogram FSM template** | Starter template for Telegram bots | Python · aiogram | [Code](https://github.com/Sardor-web-dev/fsm_template) |
 
-### 🧩 [Portfolio Website](https://github.com/Sardor-web-dev/React-partfolio)
-Personal portfolio to showcase my projects and skills.  
-**Tech stack:** React, Tailwind CSS, Vite.
+Most of my commercial work (SDS Academy LMS, an internal truck rental and accounting system, Telegram Mini Apps) is in private repositories. Ask me for a demo.
 
-### 🏙 [Kids City - E-commerce App](https://github.com/Sardor-web-dev/Kids-city-next)
-A full-featured e-commerce store for kids clothing.  
-**Tech stack:** Next.js, React, Prisma ORM, PostgreSQL, Tailwind CSS.
+## 📈 Activity
+
+<p>
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=Sardor-web-dev&theme=github-dark-blue&hide_border=true" height="160" />
+</p>
 
 ---
 
-## 📊 GitHub Stats
-
-![Sardor's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sardor-web-dev&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Sardor-web-dev&layout=compact&theme=tokyonight)
-
----
-
-## 📫 Get in Touch
-
-- 🔗 LinkedIn: [Sardor Djamolov](https://www.linkedin.com/in/sardor-djamolov-913897347)
-- 💬 Telegram: [@Djamolov_Sardor](https://t.me/Djamolov_Sardor)
-
----
-
-> ⚡ _“Code like a poet, debug like a detective.”_
-
-Thanks for visiting! Feel free to explore my repos and connect 🙌
+<p align="center">Open to freelance projects and collaborations. <a href="https://t.me/Djamolov_Sardor">Message me on Telegram →</a></p>
